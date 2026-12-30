@@ -6,7 +6,7 @@ System kontroli jakości danych dostawców.
 
 ## Problem biznesowy
 
-NordTrade łączy bazy dostawców oddziałów PL i DE przed wdrożeniemnowego ERP. 
+NordTrade łączy bazy dostawców oddziałów PL i DE przed wdrożeniem nowego ERP. 
 Nowe dane mogą zostać wprowadzone błędnie: brakujące dane, duplikaty, złe numery NIP, błędna data.
 
 ## Co robi system
