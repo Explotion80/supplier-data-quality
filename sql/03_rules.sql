@@ -3,7 +3,7 @@ INSERT INTO dq.validation_rule (rule_code, category, severity, description) VALU
     ('ID_FORMAT',       'Format',      'HIGH',     'Identyfikator w złym formacie (wzór: SUP-000123)'),
     ('NAME_MISSING',    'Kompletność', 'CRITICAL', 'Brak nazwy dostawcy'),
     ('NIP_MISSING',     'Kompletność', 'HIGH',     'Brak NIP (PL) lub numeru VAT (DE)'),
-    ('NIP_INVALID',     'Poprawność',  'CRITICAL', 'NIP MA złą długość lub cyfrę kontrolną'),
+    ('NIP_INVALID',     'Poprawność',  'CRITICAL', 'NIP ma złą długość lub cyfrę kontrolną'),
     ('EMAIL_INVALID',   'Format',      'MEDIUM',   'Niepoprawny adres e-mail'),
     ('POSTAL_INVALID',  'Format',      'MEDIUM',   'Niepoprawny kod pocztowy'),
     ('ADDRESS_MISSING', 'Kompletność', 'MEDIUM',   'Brak adresu (ulica, miasto, kod pocztowy)'),

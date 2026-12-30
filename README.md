@@ -30,7 +30,7 @@ Python, pandas, PostgreSQL, SQL, Docker Compose, Power BI
 
 - [x] Analiza wymagań i architektura
 - [x] Struktura repozytorium
-- [ ] Projekt bazy danych
+- [x] Projekt bazy danych
 - [ ] Dane testowe
 - [ ] Import, walidacja i czyszczenie
 - [ ] Dashboard Power BI
