@@ -1,0 +1,17 @@
+# hasła i konfiguracja lokalna
+.env
+
+# środowisko wirtualne Pythona
+.venv/
+
+# pliki tymaczasowe pythona i testów
+__pycache__/
+.pytest_cache/
+
+# logi programu
+logs/
+
+# ustawienia edytora i systemu
+.vscode/
+.DS_Store
+Thumbs.db
